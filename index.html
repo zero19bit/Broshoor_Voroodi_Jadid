@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#102d46">
-  <meta name="description" content="جشنواره حرکت؛ معرفی انجمن‌های علمی مهندسی کامپیوتر، مکانیک و صنایع دانشکده فنی و مهندسی میانه، دانشگاه تبریز.">
-  <meta property="og:title" content="جشنواره حرکت | دانشکده فنی و مهندسی میانه">
+  <meta name="description" content="بروشورلاین؛ راهنمای دیجیتال جشنواره حرکت، معرفی دانشکده فنی و مهندسی میانه و فعالیت انجمن‌های علمی کامپیوتر، مکانیک و صنایع دانشگاه تبریز.">
+  <meta property="og:title" content="بروشورلاین | جشنواره حرکت – دانشکده فنی و مهندسی میانه">
   <meta property="og:description" content="سه مسیر مهندسی، یک حرکت رو به آینده؛ با انجمن‌های علمی کامپیوتر، مکانیک و صنایع آشنا شو.">
   <meta property="og:type" content="website">
-  <title>جشنواره حرکت | دانشکده فنی و مهندسی میانه – دانشگاه تبریز</title>
+  <title>بروشورلاین | جشنواره حرکت – دانشکده فنی و مهندسی میانه</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -325,6 +325,25 @@
       .footer-links { gap: 12px; }
       .marquee-inner { justify-content: flex-start; gap: 20px; font-size: 10px; }
     }
+   
+    .hero .hero-faculty { display:block; font-size:clamp(23px,3.3vw,43px); letter-spacing:-.6px; }
+    .hero-copy .hero-university { color:#ead9b9; font-weight:800; margin-bottom:14px; }
+    .hero-core span { font-size:10px; letter-spacing:1px; }
+    .activity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; align-items:stretch; }
+    .activity-panel { display:flex; flex-direction:column; background:white; border:1px solid var(--line); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); }
+    .activity-heading { display:flex; align-items:center; gap:12px; padding-bottom:17px; border-bottom:1px solid var(--line); }
+    .activity-heading img { width:58px; height:58px; object-fit:contain; flex-shrink:0; }
+    .activity-heading span { color:#806238; font-size:11px; font-weight:800; }
+    .activity-heading h3 { margin:4px 0 0; color:var(--navy); font-size:15px; line-height:1.7; }
+    .activity-item { padding:17px 0; border-bottom:1px solid var(--line); }
+    .activity-status { color:#416b70; background:#eaf2ef; border-radius:100px; padding:4px 10px; font-size:10px; font-weight:800; display:inline-block; }
+    .activity-item h4 { margin:8px 0 5px; color:var(--navy); font-size:14px; line-height:1.7; }
+    .activity-item p,.activity-note { margin:0; color:#526576; font-size:12px; line-height:2.1; }
+    .activity-source { margin-top:auto; padding-top:18px; font-size:12px; color:var(--navy); font-weight:900; }
+    .activity-source:hover { text-decoration:underline; }
+    .activity-note { margin-top:24px; text-align:center; }
+    @media(max-width:900px) { .activity-grid { grid-template-columns:1fr; } }
+    @media(max-width:480px) { .activity-panel { padding:18px; } .hero .hero-faculty { font-size:25px; } }
   </style>
 </head>
 <body>
@@ -334,13 +353,14 @@
       <a class="brand" href="#home" aria-label="بازگشت به ابتدای صفحه">
         <img src="assets/university-tabriz.svg" alt="نشان دانشگاه تبریز">
         <span class="brand-copy">
-          <strong>دانشکده فنی و مهندسی میانه</strong>
-          <small>دانشگاه تبریز</small>
+          <strong>بروشورلاین</strong>
+          <small>جشنواره حرکت · دانشگاه تبریز</small>
         </span>
       </a>
       <nav class="nav-links" aria-label="ناوبری اصلی">
         <a href="#festival">جشنواره حرکت</a>
         <a href="#associations">انجمن‌های علمی</a>
+        <a href="#activities">فعالیت‌ها</a>
         <a href="#faculty">درباره دانشکده</a>
         <a href="#connect">ارتباط با ما</a>
       </nav>
@@ -350,6 +370,7 @@
     <nav class="mobile-nav" id="mobileNav" aria-label="ناوبری موبایل">
       <a href="#festival">جشنواره حرکت</a>
       <a href="#associations">انجمن‌های علمی</a>
+        <a href="#activities">فعالیت‌ها</a>
       <a href="#faculty">درباره دانشکده</a>
       <a href="#connect">ارتباط با ما</a>
     </nav>
@@ -359,8 +380,9 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <span class="eyebrow">جشنواره حرکت <span aria-hidden="true">✦</span> دانشگاه تبریز</span>
-          <h1>سه مسیر مهندسی،<br><em>یک حرکت رو به آینده</em></h1>
+          <span class="eyebrow">بروشورلاین <span aria-hidden="true">✦</span> راهنمای دیجیتال غرفه</span>
+          <h1>جشنواره حرکت<br><em class="hero-faculty">دانشکده فنی و مهندسی میانه</em></h1>
+          <p class="hero-university">دانشگاه تبریز | سه مسیر مهندسی، یک حرکت رو به آینده</p>
           <p>
             به دنیای ایده‌ها، تجربه‌ها و خلاقیت دانشجویی خوش آمدی. در کنار انجمن‌های علمی
             مهندسی کامپیوتر، مکانیک و صنایع دانشکده فنی و مهندسی میانه، از زاویه‌ای تازه
@@ -369,7 +391,7 @@
           </p>
           <div class="hero-actions">
             <a class="btn btn-gold" href="#associations">آشنایی با انجمن‌ها <span aria-hidden="true">←</span></a>
-            <a class="btn btn-outline" href="#connect">راه‌های ارتباطی</a>
+            <a class="btn btn-outline" href="#activities">فعالیت‌های انجمن‌ها</a>
           </div>
           <div class="hero-note">
             <span><b>۰۱</b> ایده و خلاقیت</span>
@@ -380,7 +402,7 @@
         <div class="hero-art reveal" aria-label="سه انجمن علمی کامپیوتر، مکانیک و صنایع">
           <div class="orbit"></div>
           <div class="hero-core">
-            <span>MOVE</span>
+            <span>BROSHOORLINE</span>
             <strong>از ایده تا اثر</strong>
             <small>حرکت برای ساختن</small>
           </div>
@@ -505,7 +527,41 @@
       </div>
     </section>
 
-    <section class="section" id="faculty">
+    <section class="section" id="activities">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">STUDENT ACTIVITIES</span>
+          <h2 class="section-title">فعالیت‌های انجمن‌های علمی دانشکده</h2>
+          <p class="section-description">از آموزش و کار گروهی تا تجربه‌های تخصصی؛ نمونه‌ای از اطلاعیه‌های منتشرشده و مسیرهای فعالیت انجمن‌های علمی دانشکده فنی و مهندسی میانه.</p>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-panel reveal">
+            <header class="activity-heading"><img src="assets/association-computer.svg" alt="" loading="lazy"><div><span>۰۱ / کامپیوتر</span><h3>انجمن علمی مهندسی کامپیوتر</h3></div></header>
+            <div class="activity-item"><span class="activity-status">فعالیت ثبت‌شده</span><h4>انتخابات شورای مرکزی دوره دوازدهم</h4><p>مشارکت در انتخابات انجمن‌های علمی دانشکده در ۱۰ آبان ۱۴۰۵ و آغاز دوره جدید فعالیت دانشجویی.</p></div>
+            <div class="activity-item"><span class="activity-status">فعالیت مستمر</span><h4>اطلاع‌رسانی علمی و آموزشی</h4><p>انتشار اخبار، فرصت‌های یادگیری، اطلاعیه‌های رویدادها و محتوای مرتبط با مهندسی کامپیوتر در کانال انجمن.</p></div>
+            <div class="activity-item"><span class="activity-status">اهداف اعلام‌شده دوره جدید</span><h4>کارگاه‌ها و مهارت‌آموزی</h4><p>دوره‌های تخصصی کامپیوتر، نشست‌های انتقال تجربه و برنامه‌های مرتبط با صنعت و بازار کار.</p></div>
+            <a class="activity-source" href="https://t.me/Computer_SCM" target="_blank" rel="noopener noreferrer">آرشیو و اطلاعیه‌های انجمن ↗</a>
+          </article>
+          <article class="activity-panel reveal">
+            <header class="activity-heading"><img src="assets/association-mechanical.svg" alt="" loading="lazy"><div><span>۰۲ / مکانیک</span><h3>انجمن علمی مهندسی مکانیک</h3></div></header>
+            <div class="activity-item"><span class="activity-status">دوره اعلام‌شده</span><h4>آموزش طراحی مهندسی با CATIA</h4><p>دوره مقدماتی مدل‌سازی و طراحی به کمک رایانه همراه با جلسات رفع اشکال.</p></div>
+            <div class="activity-item"><span class="activity-status">کارگاه اعلام‌شده</span><h4>آموزش مقدماتی SOLIDWORKS</h4><p>کارگاه مجازی با همکاری اتحادیه انجمن‌های علمی دانشجویی مهندسی مکانیک ایران و انجمن‌های همکار.</p></div>
+            <div class="activity-item"><span class="activity-status">دوره اعلام‌شده</span><h4>طراحی و نظارت تأسیسات مکانیکی</h4><p>برنامه تخصصی حضوری با محور آشنایی دانشجویان و علاقه‌مندان با مهارت‌های حرفه‌ای تأسیسات.</p></div>
+            <a class="activity-source" href="https://t.me/MECH_MSME" target="_blank" rel="noopener noreferrer">آرشیو و اطلاعیه‌های انجمن ↗</a>
+          </article>
+          <article class="activity-panel reveal">
+            <header class="activity-heading"><img src="assets/association-industrial.svg" alt="" loading="lazy"><div><span>۰۳ / صنایع</span><h3>انجمن علمی مهندسی صنایع</h3></div></header>
+            <div class="activity-item"><span class="activity-status">فعالیت ثبت‌شده</span><h4>تشکیل انجمن و شورای مرکزی</h4><p>پذیرش اعضای ثبت‌نام‌شده و اعلام جلسه انتخاب دبیر در ۱۱ آبان ۱۴۰۵، طبق اطلاعیه انجمن‌های دانشکده.</p></div>
+            <div class="activity-item"><span class="activity-status">زمینه پیشنهادی فعالیت</span><h4>تحلیل و بهینه‌سازی سیستم‌ها</h4><p>یادگیری ابزارهای تحلیل داده، تحقیق در عملیات و شناخت فرایندهای تولید و خدمات.</p></div>
+            <div class="activity-item"><span class="activity-status">زمینه پیشنهادی فعالیت</span><h4>مدیریت پروژه و ارتباط با صنعت</h4><p>فرصت مشارکت در پروژه‌های گروهی، برنامه‌ریزی و آشنایی با مسائل واقعی سازمان‌ها.</p></div>
+            <a class="activity-source" href="https://t.me/Industrial_TabrizUni" target="_blank" rel="noopener noreferrer">کانال انجمن صنایع ↗</a>
+          </article>
+        </div>
+        <p class="activity-note">نمونه‌های بالا از اطلاعیه‌های عمومی انجمن‌ها استخراج شده‌اند. برنامه‌های اعلام‌شده و زمینه‌های پیشنهادی به معنی تأیید برگزاری یا تکمیل آن‌ها نیستند. برای اخبار و گزارش‌های کامل، کانال‌های انجمن‌ها را دنبال کنید.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="faculty">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-kicker">OUR FACULTY</span>
@@ -636,7 +692,7 @@
           <a href="#connect">کانال‌ها</a>
         </nav>
       </div>
-      <div class="footer-bottom">سه مسیر مهندسی، یک حرکت رو به آینده · انجمن‌های علمی دانشکده فنی و مهندسی میانه</div>
+      <div class="footer-bottom">بروشورلاین · جشنواره حرکت · انجمن‌های علمی دانشکده فنی و مهندسی میانه – دانشگاه تبریز</div>
     </div>
   </footer>
 
