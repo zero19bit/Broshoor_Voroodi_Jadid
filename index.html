@@ -17,12 +17,12 @@
       --ink: #172a3a;
       --navy: #102d46;
       --navy-2: #183e5b;
-      --blue: #2c6682;
-      --teal: #4c9695;
-      --gold: #c6a36a;
-      --gold-light: #ead9b9;
+      --blue: #25465f;
+      --navy-accent: #38556c;
+      --cream-accent: #e9e2d5;
+      --cream-light: #f1ece3;
       --cream: #f5f1e8;
-      --paper: #fffdfa;
+      --paper: #ffffff;
       --line: #e6e0d4;
       --muted: #647585;
       --white: #fff;
@@ -41,13 +41,13 @@
     a { color: inherit; text-decoration: none; }
     button { font: inherit; }
     button, a { -webkit-tap-highlight-color: transparent; }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--cream-accent); outline-offset: 4px; }
     img { max-width: 100%; }
     .container { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
-    .progress { position: fixed; inset: 0 0 auto auto; z-index: 100; width: 0; height: 3px; background: linear-gradient(90deg, #e5c58d, #72b4b0); }
+    .progress { position: fixed; inset: 0 0 auto auto; z-index: 100; width: 0; height: 3px; background: linear-gradient(90deg, #f0e9dd, #ffffff); }
     .site-header {
       position: sticky; top: 0; z-index: 90;
-      background: rgba(255,253,250,.94);
+      background: rgba(255,255,255,.94);
       border-bottom: 1px solid rgba(16,45,70,.08);
       backdrop-filter: blur(18px);
     }
@@ -59,7 +59,7 @@
     .brand-copy small { display: block; color: var(--muted); font-size: 11px; font-weight: 600; }
     .nav-links { display: flex; align-items: center; gap: 27px; margin-right: auto; }
     .nav-links a { color: #46596a; font-size: 12px; font-weight: 800; transition: color .2s; }
-    .nav-links a:hover { color: var(--teal); }
+    .nav-links a:hover { color: var(--navy-accent); }
     .nav-action {
       border: 0; border-radius: 100px; padding: 12px 19px;
       background: var(--navy); color: white; font-size: 12px; font-weight: 800;
@@ -79,8 +79,8 @@
       position: relative; overflow: hidden; isolation: isolate;
       color: white;
       background:
-        radial-gradient(circle at 15% 15%, rgba(77,150,149,.22), transparent 32%),
-        radial-gradient(circle at 88% 80%, rgba(198,163,106,.17), transparent 34%),
+        radial-gradient(circle at 15% 15%, rgba(255,255,255,.22), transparent 32%),
+        radial-gradient(circle at 88% 80%, rgba(245,241,232,.17), transparent 34%),
         linear-gradient(125deg, #0d263c 0%, #153b56 56%, #102d46 100%);
       padding: 76px 0 82px;
     }
@@ -93,47 +93,47 @@
     .hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 48px; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
-      border: 1px solid rgba(234,217,185,.42); border-radius: 100px;
-      color: #f0dfc0; font-size: 12px; font-weight: 800; letter-spacing: .1px;
+      border: 1px solid rgba(245,241,232,.42); border-radius: 100px;
+      color: #f5f1e8; font-size: 12px; font-weight: 800; letter-spacing: .1px;
       background: rgba(255,255,255,.04);
     }
-    .eyebrow:before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #d7b77f; box-shadow: 0 0 0 5px rgba(215,183,127,.13); }
+    .eyebrow:before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #f5f1e8; box-shadow: 0 0 0 5px rgba(245,241,232,.13); }
     .hero h1 { margin: 23px 0 15px; font-size: clamp(38px, 5vw, 66px); line-height: 1.48; font-weight: 900; letter-spacing: -1.5px; }
-    .hero h1 em { color: #e4c58e; font-style: normal; }
+    .hero h1 em { color: #f5f1e8; font-style: normal; }
     .hero-copy > p { max-width: 600px; margin: 0; color: #d6e0e6; font-size: 15px; line-height: 2.25; font-weight: 500; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
     .btn { display: inline-flex; justify-content: center; align-items: center; gap: 9px; padding: 13px 21px; border-radius: 100px; font-size: 12px; font-weight: 900; transition: transform .2s, background .2s, box-shadow .2s; }
     .btn:hover { transform: translateY(-3px); }
-    .btn-gold { background: #d9b77d; color: #132d42; box-shadow: 0 5px 0 #a98550; }
+    .btn-cream { background: #f5f1e8; color: #132d42; box-shadow: 0 5px 0 #c7c0b4; }
     .btn-outline { border: 1px solid rgba(255,255,255,.35); color: white; background: rgba(255,255,255,.04); }
     .hero-note { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 35px; color: #b7c8d2; font-size: 11px; font-weight: 700; }
     .hero-note span { display: inline-flex; align-items: center; gap: 7px; }
-    .hero-note b { color: #e7c994; font-size: 18px; font-weight: 900; }
+    .hero-note b { color: #f5f1e8; font-size: 18px; font-weight: 900; }
 
     .hero-art { min-height: 465px; position: relative; display: grid; place-items: center; }
     .orbit {
       position: absolute; width: min(390px, 92%); aspect-ratio: 1;
-      border: 1px solid rgba(234,217,185,.36); border-radius: 50%;
+      border: 1px solid rgba(245,241,232,.36); border-radius: 50%;
       box-shadow: 0 0 0 28px rgba(255,255,255,.025), 0 0 0 58px rgba(255,255,255,.018);
     }
-    .orbit:before, .orbit:after { content: ""; position: absolute; border-radius: 50%; background: var(--gold); }
+    .orbit:before, .orbit:after { content: ""; position: absolute; border-radius: 50%; background: var(--cream-accent); }
     .orbit:before { width: 8px; height: 8px; top: 13%; right: 17%; }
-    .orbit:after { width: 5px; height: 5px; bottom: 17%; left: 13%; background: #76b8b2; }
+    .orbit:after { width: 5px; height: 5px; bottom: 17%; left: 13%; background: #ffffff; }
     .hero-core {
       width: 178px; height: 178px; border-radius: 50%; position: relative; z-index: 2;
       display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px;
-      border: 1px solid rgba(234,217,185,.68);
+      border: 1px solid rgba(245,241,232,.68);
       background: radial-gradient(circle at 30% 20%, #28526b, #102d46 68%);
       box-shadow: 0 0 0 12px rgba(255,255,255,.035), 0 20px 45px rgba(0,0,0,.2);
     }
-    .hero-core span { color: #e2c38d; font-size: 12px; font-weight: 900; letter-spacing: 5px; direction: ltr; }
+    .hero-core span { color: #f5f1e8; font-size: 12px; font-weight: 900; letter-spacing: 5px; direction: ltr; }
     .hero-core strong { color: white; font-size: 18px; font-weight: 900; }
     .hero-core small { color: #b9cbd4; font-size: 10px; }
     .logo-chip {
       position: absolute; z-index: 3; width: 132px; min-height: 126px; padding: 12px 12px 10px;
       display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
-      border: 1px solid rgba(234,217,185,.7); border-radius: 19px;
-      background: rgba(255,253,250,.97); color: var(--navy);
+      border: 1px solid rgba(245,241,232,.7); border-radius: 19px;
+      background: rgba(255,255,255,.97); color: var(--navy);
       box-shadow: 0 16px 38px rgba(0,0,0,.2);
     }
     .logo-chip img { width: 82px; height: 78px; object-fit: contain; }
@@ -143,15 +143,15 @@
     .chip-industrial { left: 0; top: 39%; transform: rotate(-5deg); }
     .orbit-caption { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); color: #c6d6dc; font-size: 10px; white-space: nowrap; letter-spacing: .4px; }
 
-    .marquee { overflow: hidden; background: #e9dfcc; color: #314b5d; border-bottom: 1px solid #dfd1b7; }
+    .marquee { overflow: hidden; background: #f0ebe2; color: #314b5d; border-bottom: 1px solid #e6e0d4; }
     .marquee-inner { display: flex; justify-content: center; align-items: center; gap: 34px; min-height: 49px; white-space: nowrap; font-size: 11px; font-weight: 900; letter-spacing: 1px; }
-    .marquee i { color: #a8844f; font-style: normal; }
+    .marquee i { color: #102d46; font-style: normal; }
 
     .section { padding: 88px 0; }
     .section-soft { background: #f6f3ec; }
     .section-dark { background: var(--navy); color: white; }
     .section-head { max-width: 760px; margin: 0 auto 38px; text-align: center; }
-    .section-kicker { display: inline-block; margin-bottom: 9px; color: #9a794b; font-size: 11px; font-weight: 900; letter-spacing: 1px; }
+    .section-kicker { display: inline-block; margin-bottom: 9px; color: #526576; font-size: 11px; font-weight: 900; letter-spacing: 1px; }
     .section-title { margin: 0 0 10px; color: var(--navy); font-size: clamp(27px, 3.2vw, 42px); line-height: 1.55; font-weight: 900; }
     .section-dark .section-title { color: white; }
     .section-description { margin: 0 auto; max-width: 720px; color: var(--muted); font-size: 13px; line-height: 2.2; }
@@ -171,7 +171,7 @@
       position: relative; overflow: hidden;
     }
     .intro-quote:after { content: "MOVE"; position: absolute; bottom: -34px; left: -10px; color: rgba(255,255,255,.055); font-size: 92px; font-weight: 900; letter-spacing: 5px; direction: ltr; }
-    .quote-mark { color: #d9b77d; font-size: 42px; line-height: 1; }
+    .quote-mark { color: #f5f1e8; font-size: 42px; line-height: 1; }
     .intro-quote strong { position: relative; z-index: 1; max-width: 400px; margin: 22px 0; font-size: 25px; line-height: 1.9; font-weight: 900; }
     .intro-quote small { position: relative; z-index: 1; color: #c2d4dc; font-size: 11px; }
 
@@ -234,16 +234,16 @@
       background: rgba(255,255,255,.055); transition: .2s;
     }
     .channel-card:hover { background: rgba(255,255,255,.11); transform: translateY(-4px); }
-    .channel-card span { color: #e2c38d; font-size: 10px; font-weight: 800; }
+    .channel-card span { color: #f5f1e8; font-size: 10px; font-weight: 800; }
     .channel-card strong { display: block; margin-top: 7px; color: white; font-size: 14px; font-weight: 900; }
     .channel-card small { color: #b8cbd5; font-size: 10px; line-height: 1.8; }
-    .channel-arrow { align-self: flex-end; color: #e2c38d; font-size: 18px; }
+    .channel-arrow { align-self: flex-end; color: #f5f1e8; font-size: 18px; }
 
     .faq-list { max-width: 850px; margin: auto; display: grid; gap: 11px; }
     .faq-list details { padding: 0 20px; border: 1px solid var(--line); border-radius: 17px; background: white; }
     .faq-list summary { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 17px 0; cursor: pointer; list-style: none; color: var(--navy); font-size: 13px; font-weight: 900; }
     .faq-list summary::-webkit-details-marker { display: none; }
-    .faq-list summary:after { content: "+"; color: #9a794b; font-size: 22px; font-weight: 500; }
+    .faq-list summary:after { content: "+"; color: #526576; font-size: 22px; font-weight: 500; }
     .faq-list details[open] summary:after { content: "−"; }
     .faq-list details p { margin: 0; padding: 0 0 18px; color: #627382; font-size: 12px; line-height: 2.2; }
 
@@ -327,16 +327,16 @@
     }
    
     .hero .hero-faculty { display:block; font-size:clamp(23px,3.3vw,43px); letter-spacing:-.6px; }
-    .hero-copy .hero-university { color:#ead9b9; font-weight:800; margin-bottom:14px; }
+    .hero-copy .hero-university { color:#f1ece3; font-weight:800; margin-bottom:14px; }
     .hero-core span { font-size:10px; letter-spacing:1px; }
     .activity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; align-items:stretch; }
     .activity-panel { display:flex; flex-direction:column; background:white; border:1px solid var(--line); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); }
     .activity-heading { display:flex; align-items:center; gap:12px; padding-bottom:17px; border-bottom:1px solid var(--line); }
     .activity-heading img { width:58px; height:58px; object-fit:contain; flex-shrink:0; }
-    .activity-heading span { color:#806238; font-size:11px; font-weight:800; }
+    .activity-heading span { color:#526576; font-size:11px; font-weight:800; }
     .activity-heading h3 { margin:4px 0 0; color:var(--navy); font-size:15px; line-height:1.7; }
     .activity-item { padding:17px 0; border-bottom:1px solid var(--line); }
-    .activity-status { color:#416b70; background:#eaf2ef; border-radius:100px; padding:4px 10px; font-size:10px; font-weight:800; display:inline-block; }
+    .activity-status { color:#102d46; background:#f5f1e8; border-radius:100px; padding:4px 10px; font-size:10px; font-weight:800; display:inline-block; }
     .activity-item h4 { margin:8px 0 5px; color:var(--navy); font-size:14px; line-height:1.7; }
     .activity-item p,.activity-note { margin:0; color:#526576; font-size:12px; line-height:2.1; }
     .activity-source { margin-top:auto; padding-top:18px; font-size:12px; color:var(--navy); font-weight:900; }
@@ -346,10 +346,17 @@
     @media(max-width:480px) { .activity-panel { padding:18px; } .hero .hero-faculty { font-size:25px; } }
   
 /* Broline: compact editorial interface, original visual identity */
-.brand-dot{color:#a8844f}.brand-copy strong{font-size:24px;letter-spacing:-.8px}.brand-copy small{font-size:9px;letter-spacing:1.7px}.nav{min-height:66px}.hero{padding:40px 0 45px}.hero-grid{gap:28px}.hero-art{min-height:335px}.orbit{width:min(280px,82%)}.hero-core{width:134px;height:134px}.hero-core span{font-size:10px;letter-spacing:2px}.hero-core strong{font-size:15px}.logo-chip{width:105px;min-height:97px;padding:9px;border-radius:16px;transition:transform .2s,box-shadow .2s}.logo-chip img{width:60px;height:55px}.logo-chip:hover,.logo-chip:focus-visible{transform:translateY(-4px);box-shadow:0 12px 30px #0005}.hero h1{font-size:clamp(34px,4.7vw,60px);margin:12px 0 5px;line-height:1.4}.hero .hero-faculty{font-size:clamp(20px,2.8vw,36px)}.hero-copy .hero-university{margin:0 0 10px;font-size:13px}.hero-copy>p{font-size:13px;line-height:2}.hero-actions{margin-top:20px}.hero-note{margin-top:20px}.marquee-inner{min-height:37px}.compact-section{padding:39px 0}.compact-section .section-head{margin-bottom:20px}.section-title{font-size:clamp(23px,3vw,34px)}.association-grid{align-items:start;gap:14px}.association-card{min-height:0;padding:19px;border-radius:21px;scroll-margin-top:90px}.assoc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.association-logo{width:73px;height:73px;margin:0;padding:7px;border-radius:16px}.assoc-en{font-size:10px;letter-spacing:1px;color:var(--accent);font-weight:900;margin-left:40px}.association-card:after{font-size:30px;top:15px;left:17px}.association-card h3{text-align:right;font-size:16px}.association-subtitle{text-align:right;margin:0 0 8px}.association-card p{text-align:right;font-size:12px}.field-list{justify-content:flex-start;margin:12px 0;gap:5px}.field-list span{padding:4px 9px}.activity-details{border:1px solid var(--line);border-radius:12px;padding:0 12px;margin:0 0 12px;background:#faf9f5}.activity-details summary{display:flex;align-items:center;justify-content:space-between;gap:6px;list-style:none;cursor:pointer;min-height:42px;font-size:12px;font-weight:900;color:var(--navy)}.activity-details summary::-webkit-details-marker{display:none}.activity-details summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.expand-icon{font-size:18px;line-height:1;color:var(--accent);transition:transform .2s}.activity-details[open] .expand-icon{transform:rotate(45deg)}.activity-details ul{padding:0;margin:0;list-style:none}.activity-details li{padding:8px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}.activity-details li strong{font-size:12px;color:var(--navy)}.activity-details li small{font-size:10px;color:var(--muted)}.association-link{min-height:44px;font-size:12px}.activity-note{font-size:10px;margin:12px 0 0;color:var(--muted)}.faculty-panel{padding:19px 25px;gap:20px}.faculty-panel .university-mark{padding:10px;min-height:0}.faculty-panel .university-mark img{width:80px;height:80px}.faculty-copy h2{font-size:20px;color:var(--navy);margin:0 0 5px}.faculty-copy p{font-size:12px;line-height:2;margin:0}.footer{padding-top:20px}.footer-main{padding-bottom:12px}.footer-bottom{padding:10px 0}
+.brand-dot{color:#102d46}.brand-copy strong{font-size:24px;letter-spacing:-.8px}.brand-copy small{font-size:9px;letter-spacing:1.7px}.nav{min-height:66px}.hero{padding:40px 0 45px}.hero-grid{gap:28px}.hero-art{min-height:335px}.orbit{width:min(280px,82%)}.hero-core{width:134px;height:134px}.hero-core span{font-size:10px;letter-spacing:2px}.hero-core strong{font-size:15px}.logo-chip{width:105px;min-height:97px;padding:9px;border-radius:16px;transition:transform .2s,box-shadow .2s}.logo-chip img{width:60px;height:55px}.logo-chip:hover,.logo-chip:focus-visible{transform:translateY(-4px);box-shadow:0 12px 30px #0005}.hero h1{font-size:clamp(34px,4.7vw,60px);margin:12px 0 5px;line-height:1.4}.hero .hero-faculty{font-size:clamp(20px,2.8vw,36px)}.hero-copy .hero-university{margin:0 0 10px;font-size:13px}.hero-copy>p{font-size:13px;line-height:2}.hero-actions{margin-top:20px}.hero-note{margin-top:20px}.marquee-inner{min-height:37px}.compact-section{padding:39px 0}.compact-section .section-head{margin-bottom:20px}.section-title{font-size:clamp(23px,3vw,34px)}.association-grid{align-items:start;gap:14px}.association-card{min-height:0;padding:19px;border-radius:21px;scroll-margin-top:90px}.assoc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.association-logo{width:73px;height:73px;margin:0;padding:7px;border-radius:16px}.assoc-en{font-size:10px;letter-spacing:1px;color:var(--accent);font-weight:900;margin-left:40px}.association-card:after{font-size:30px;top:15px;left:17px}.association-card h3{text-align:right;font-size:16px}.association-subtitle{text-align:right;margin:0 0 8px}.association-card p{text-align:right;font-size:12px}.field-list{justify-content:flex-start;margin:12px 0;gap:5px}.field-list span{padding:4px 9px}.activity-details{border:1px solid var(--line);border-radius:12px;padding:0 12px;margin:0 0 12px;background:#faf9f5}.activity-details summary{display:flex;align-items:center;justify-content:space-between;gap:6px;list-style:none;cursor:pointer;min-height:42px;font-size:12px;font-weight:900;color:var(--navy)}.activity-details summary::-webkit-details-marker{display:none}.activity-details summary:focus-visible{outline:2px solid var(--cream-accent);outline-offset:3px}.expand-icon{font-size:18px;line-height:1;color:var(--accent);transition:transform .2s}.activity-details[open] .expand-icon{transform:rotate(45deg)}.activity-details ul{padding:0;margin:0;list-style:none}.activity-details li{padding:8px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}.activity-details li strong{font-size:12px;color:var(--navy)}.activity-details li small{font-size:10px;color:var(--muted)}.association-link{min-height:44px;font-size:12px}.activity-note{font-size:10px;margin:12px 0 0;color:var(--muted)}.faculty-panel{padding:19px 25px;gap:20px}.faculty-panel .university-mark{padding:10px;min-height:0}.faculty-panel .university-mark img{width:80px;height:80px}.faculty-copy h2{font-size:20px;color:var(--navy);margin:0 0 5px}.faculty-copy p{font-size:12px;line-height:2;margin:0}.footer{padding-top:20px}.footer-main{padding-bottom:12px}.footer-bottom{padding:10px 0}
 @media(max-width:780px){.hero{padding:25px 0 27px}.hero-grid{gap:18px}.hero-art{min-height:250px;margin:0}.orbit{width:min(216px,70%)}.hero-core{width:108px;height:108px}.hero-core strong{font-size:13px}.hero-core small{font-size:9px}.logo-chip{width:83px;min-height:79px;padding:5px;gap:3px}.logo-chip img{width:48px;height:45px}.logo-chip span{font-size:9px}.chip-computer{right:9%;top:0}.chip-mechanical{right:9%;bottom:1%}.chip-industrial{left:7%;top:36%}.orbit-caption{display:none}.hero-note{display:none}.compact-section{padding:25px 0}.association-grid{grid-template-columns:1fr;gap:12px}.association-card{padding:15px}.association-logo{width:62px;height:62px}.association-card:hover{transform:none}.faculty-panel{padding:16px;gap:12px}.faculty-panel .university-mark img{width:64px;height:64px}.faculty-copy h2{font-size:16px}.footer-links{font-size:11px}}
 @media(max-width:420px){.hero-art{min-height:220px}.hero h1{font-size:35px}.hero .hero-faculty{font-size:22px}.hero-actions{gap:8px}.btn{padding:10px 13px;font-size:11px}.hero-core{width:96px;height:96px}.logo-chip{width:75px;min-height:69px}.logo-chip img{width:42px;height:39px}.chip-computer,.chip-mechanical{right:7%}.chip-industrial{left:4%}.orbit{width:195px}.association-card h3{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.logo-chip,.expand-icon{transition:none}}
+
+/* Navy, white and cream — retain original association logos */
+:root{--ink:#102d46;--navy:#102d46;--navy-2:#183e5b;--paper:#ffffff;--cream:#f5f1e8;--muted:#526576;--line:#e6e0d4;--cream-accent:#e9e2d5;--cream-light:#f5f1e8}
+.site-header{background:rgba(255,255,255,.96)}
+.hero{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.10),transparent 35%),radial-gradient(circle at 90% 80%,rgba(245,241,232,.08),transparent 40%),linear-gradient(125deg,#0b2034,#183e5b 65%,#102d46)}
+.hero h1{color:#ffffff}.hero .hero-faculty,.hero-copy .hero-university,.eyebrow,.hero-core span{color:#f5f1e8}.btn-cream{background:#f5f1e8;color:#102d46;box-shadow:0 4px 0 #c7c0b4}.progress{background:#102d46}.marquee{background:#f5f1e8;color:#102d46;border-color:#e6e0d4}.marquee i,.section-kicker,.brand-dot{color:#102d46}.section-soft{background:#f5f1e8}.association-card{--accent:#102d46;background:#fff}.association-card:after{color:#e9e2d5}.field-list span,.activity-details{background:#f5f1e8;color:#102d46}.association-card p{line-height:2.05}.association-card .activity-desc{font-size:11px;color:var(--muted);line-height:1.8;margin:1px 0 0}.association-link{background:#102d46;color:#fff}.association-link:hover{background:#183e5b}.festival-intro{padding:24px 0;background:#fff}.festival-strip{display:grid;grid-template-columns:minmax(160px,.65fr) 1.8fr;align-items:center;gap:23px;padding:21px 24px;border:1px solid var(--line);border-radius:20px;background:#fff}.festival-label{border-left:1px solid var(--line);padding-left:20px}.festival-label h2{font-size:19px;color:#102d46;margin:0;line-height:1.7}.festival-strip p{font-size:13px;color:#526576;line-height:2.1;margin:0}.faculty-copy p{font-size:13px}.activity-details summary:focus-visible,a:focus-visible,button:focus-visible{outline-color:#526576}
+@media(max-width:780px){.festival-intro{padding:17px 0}.festival-strip{grid-template-columns:1fr;gap:7px;padding:16px}.festival-label{border-left:0;padding-left:0}.festival-label h2{font-size:17px}.festival-strip p{font-size:12px}.faculty-copy p{font-size:12px}}
 </style>
 </head>
 <body>
@@ -364,7 +371,7 @@
         </span>
       </a>
       <nav class="nav-links" aria-label="ناوبری اصلی">
-        <a href="#home">جشنواره حرکت</a>
+        <a href="#festival">جشنواره حرکت</a>
         <a href="#associations">انجمن‌های علمی</a>
         <a href="#faculty">درباره دانشکده</a>
       </nav>
@@ -372,7 +379,7 @@
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileNav">☰</button>
     </div>
     <nav class="mobile-nav" id="mobileNav" aria-label="ناوبری موبایل">
-      <a href="#home">جشنواره حرکت</a>
+      <a href="#festival">جشنواره حرکت</a>
       <a href="#associations">انجمن‌های علمی</a>
       <a href="#faculty">درباره دانشکده</a>
       <a href="#associations">ارتباط با ما</a>
@@ -386,9 +393,9 @@
           <span class="eyebrow">جشنواره حرکت دانشگاه تبریز <span aria-hidden="true">✦</span></span>
           <h1>جشنواره حرکت<br><em class="hero-faculty">دانشکده فنی و مهندسی میانه</em></h1>
           <p class="hero-university">دانشگاه تبریز</p>
-          <p>سه انجمن، سه مسیر مهندسی، یک حرکت رو به آینده. با ایده‌ها و فعالیت‌های دانشجویان دانشکده آشنا شو.</p>
+          <p>به برولاین، راهنمای دیجیتال غرفه دانشکده فنی و مهندسی میانه خوش آمدید. اینجا با سه انجمن علمی، مسیرهای تخصصی، فعالیت‌ها و فرصت‌های همکاری دانشجویان آشنا می‌شوید؛ سه مسیر مهندسی، یک حرکت رو به آینده.</p>
           <div class="hero-actions">
-            <a class="btn btn-gold" href="#associations">آشنایی با انجمن‌ها <span aria-hidden="true">←</span></a>
+            <a class="btn btn-cream" href="#associations">آشنایی با انجمن‌ها <span aria-hidden="true">←</span></a>
             <a class="btn btn-outline" href="#faculty">درباره دانشکده</a>
           </div>
           <div class="hero-note"><span><b>۰۳</b> انجمن علمی</span><span>از ایده تا اثر</span></div>
@@ -423,29 +430,30 @@
       </div>
     </div>
 
+    <section class="festival-intro" id="festival" aria-labelledby="festival-heading"><div class="container"><div class="festival-strip reveal"><div class="festival-label"><span class="section-kicker">ABOUT / MOVEMENT</span><h2 id="festival-heading">جشنواره حرکت چیست؟</h2></div><p>جشنواره حرکت فرصتی برای معرفی توانمندی‌ها و دستاوردهای انجمن‌های علمی دانشجویی است؛ فضایی برای تبادل تجربه، نمایش ایده‌ها و شکل‌گیری همکاری‌های تازه میان دانشجویان رشته‌های مختلف.</p></div></div></section>
     <section class="section section-soft compact-section" id="associations">
-<div class="container"><div class="section-head reveal"><span class="section-kicker">EXPLORE / 01—03</span><h2 class="section-title">سه مسیر، یک آینده</h2><p class="section-description">انجمن موردعلاقه‌ات را کشف کن؛ برای دیدن فعالیت‌ها، کارت آن را باز کن.</p></div>
+<div class="container"><div class="section-head reveal"><span class="section-kicker">EXPLORE / 01—03</span><h2 class="section-title">سه مسیر، یک آینده</h2><p class="section-description">انجمن‌های علمی پلی میان آموزش دانشگاهی و تجربه عملی هستند. با حوزه تخصصی هر انجمن آشنا شوید و برای مشاهده فعالیت‌ها و برنامه‌ها، بخش مربوط به آن را باز کنید.</p></div>
 <div class="association-grid"><article class="association-card computer reveal" data-number="01" id="computer">
 <div class="assoc-top"><div class="association-logo"><img src="assets/association-computer.svg" alt="لوگوی انجمن علمی مهندسی کامپیوتر" width="82" height="82" loading="lazy"></div><span class="assoc-en" lang="en" dir="ltr">COMPUTER</span></div>
-<h3>انجمن علمی مهندسی کامپیوتر</h3><div class="association-subtitle">از منطق تا محصول دیجیتال</div><p>برنامه‌نویسی، هوش مصنوعی، شبکه و امنیت.</p>
+<h3>انجمن علمی مهندسی کامپیوتر</h3><div class="association-subtitle">از منطق تا محصول دیجیتال</div><p>انجمن علمی کامپیوتر فضایی برای یادگیری گروهی، توسعه مهارت‌های برنامه‌نویسی و آشنایی با فناوری‌های نوین است؛ از هوش مصنوعی و توسعه نرم‌افزار تا شبکه و امنیت سایبری.</p>
 <div class="field-list"><span>AI</span><span>کدنویسی</span><span>امنیت</span></div>
-<details class="activity-details"><summary><span>فعالیت‌ها و برنامه‌ها</span><span class="expand-icon" aria-hidden="true">+</span></summary><ul><li><strong>اطلاع‌رسانی علمی و آموزشی</strong><small>فعالیت مستمر</small></li><li><strong>انتخابات شورای مرکزی</strong><small>فعالیت ثبت‌شده</small></li><li><strong>کارگاه‌های تخصصی و انتقال تجربه</strong><small>اهداف اعلام‌شده</small></li></ul></details>
+<details class="activity-details"><summary><span>فعالیت‌ها و برنامه‌ها</span><span class="expand-icon" aria-hidden="true">+</span></summary><ul><li><strong>اطلاع‌رسانی علمی و آموزشی</strong><small>فعالیت مستمر</small><p class="activity-desc">انتشار فرصت‌های یادگیری و اطلاعیه‌های مرتبط با رشته.</p></li><li><strong>انتخابات شورای مرکزی</strong><small>فعالیت ثبت‌شده</small><p class="activity-desc">مشارکت دانشجویان در شکل‌گیری دوره جدید انجمن.</p></li><li><strong>کارگاه‌های تخصصی و انتقال تجربه</strong><small>اهداف اعلام‌شده</small><p class="activity-desc">آشنایی با مهارت‌های تخصصی و مسیرهای حرفه‌ای.</p></li></ul></details>
 <a class="association-link" href="https://t.me/Computer_SCM" target="_blank" rel="noopener noreferrer">کانال انجمن کامپیوتر<span aria-hidden="true">↗</span></a></article>
 <article class="association-card mechanical reveal" data-number="02" id="mechanical">
 <div class="assoc-top"><div class="association-logo"><img src="assets/association-mechanical.svg" alt="لوگوی انجمن علمی مهندسی مکانیک" width="82" height="82" loading="lazy"></div><span class="assoc-en" lang="en" dir="ltr">MECHANICAL</span></div>
-<h3>انجمن علمی مهندسی مکانیک</h3><div class="association-subtitle">از طراحی تا ساخت و حرکت</div><p>طراحی مهندسی، ساخت، رباتیک و انرژی.</p>
+<h3>انجمن علمی مهندسی مکانیک</h3><div class="association-subtitle">از طراحی تا ساخت و حرکت</div><p>انجمن علمی مکانیک به پیوند دانش نظری و تجربه مهندسی می‌پردازد؛ با تمرکز بر طراحی و ساخت، نرم‌افزارهای مهندسی، رباتیک و شناخت سیستم‌های مکانیکی و انرژی.</p>
 <div class="field-list"><span>CAD</span><span>رباتیک</span><span>ساخت</span></div>
-<details class="activity-details"><summary><span>فعالیت‌ها و برنامه‌ها</span><span class="expand-icon" aria-hidden="true">+</span></summary><ul><li><strong>آموزش CATIA</strong><small>دوره اعلام‌شده</small></li><li><strong>کارگاه SOLIDWORKS</strong><small>کارگاه اعلام‌شده</small></li><li><strong>طراحی و نظارت تأسیسات</strong><small>دوره اعلام‌شده</small></li></ul></details>
+<details class="activity-details"><summary><span>فعالیت‌ها و برنامه‌ها</span><span class="expand-icon" aria-hidden="true">+</span></summary><ul><li><strong>آموزش CATIA</strong><small>دوره اعلام‌شده</small><p class="activity-desc">آشنایی با ابزارهای طراحی و مدل‌سازی مهندسی.</p></li><li><strong>کارگاه SOLIDWORKS</strong><small>کارگاه اعلام‌شده</small><p class="activity-desc">آموزش مقدماتی طراحی سه‌بعدی قطعات.</p></li><li><strong>طراحی و نظارت تأسیسات</strong><small>دوره اعلام‌شده</small><p class="activity-desc">آشنایی با مهارت‌های تخصصی تأسیسات مکانیکی.</p></li></ul></details>
 <a class="association-link" href="https://t.me/MECH_MSME" target="_blank" rel="noopener noreferrer">کانال انجمن مکانیک<span aria-hidden="true">↗</span></a></article>
 <article class="association-card industrial reveal" data-number="03" id="industrial">
 <div class="assoc-top"><div class="association-logo"><img src="assets/association-industrial.svg" alt="لوگوی انجمن علمی مهندسی صنایع" width="82" height="82" loading="lazy"></div><span class="assoc-en" lang="en" dir="ltr">INDUSTRIAL</span></div>
-<h3>انجمن علمی مهندسی صنایع</h3><div class="association-subtitle">از فرایند تا تصمیم هوشمند</div><p>تحلیل داده، مدیریت پروژه و بهینه‌سازی سیستم‌ها.</p>
+<h3>انجمن علمی مهندسی صنایع</h3><div class="association-subtitle">از فرایند تا تصمیم هوشمند</div><p>انجمن علمی صنایع با رویکردی تحلیلی و سیستمی، زمینه آشنایی با مدیریت پروژه، تحلیل داده، برنامه‌ریزی و بهینه‌سازی فرایندها و منابع را فراهم می‌کند.</p>
 <div class="field-list"><span>داده</span><span>بهینه‌سازی</span><span>مدیریت</span></div>
-<details class="activity-details"><summary><span>فعالیت‌ها و برنامه‌ها</span><span class="expand-icon" aria-hidden="true">+</span></summary><ul><li><strong>تشکیل شورای مرکزی</strong><small>فعالیت ثبت‌شده</small></li><li><strong>تحلیل و بهینه‌سازی سیستم‌ها</strong><small>زمینه پیشنهادی</small></li><li><strong>مدیریت پروژه و ارتباط با صنعت</strong><small>زمینه پیشنهادی</small></li></ul></details>
+<details class="activity-details"><summary><span>فعالیت‌ها و برنامه‌ها</span><span class="expand-icon" aria-hidden="true">+</span></summary><ul><li><strong>تشکیل شورای مرکزی</strong><small>فعالیت ثبت‌شده</small><p class="activity-desc">آغاز فعالیت گروهی و سازمان‌دهی انجمن.</p></li><li><strong>تحلیل و بهینه‌سازی سیستم‌ها</strong><small>زمینه پیشنهادی</small><p class="activity-desc">شناخت روش‌های بهبود عملکرد فرایندها.</p></li><li><strong>مدیریت پروژه و ارتباط با صنعت</strong><small>زمینه پیشنهادی</small><p class="activity-desc">آشنایی با برنامه‌ریزی و مسائل واقعی سازمان‌ها.</p></li></ul></details>
 <a class="association-link" href="https://t.me/Industrial_TabrizUni" target="_blank" rel="noopener noreferrer">کانال انجمن صنایع<span aria-hidden="true">↗</span></a></article></div>
 <p class="activity-note">برنامه‌های اعلام‌شده و زمینه‌های پیشنهادی لزوماً برگزار نشده‌اند؛ اطلاعیه‌ها و گزارش‌های کامل در کانال هر انجمن قرار دارند.</p>
 </div></section>
-<section class="section compact-section" id="faculty"><div class="container"><div class="faculty-panel reveal"><div class="university-mark"><img src="assets/university-tabriz.svg" alt="نشان دانشگاه تبریز" loading="lazy"></div><div class="faculty-copy"><span class="section-kicker">OUR FACULTY</span><h2>دانشکده فنی و مهندسی میانه</h2><p>بخشی از دانشگاه تبریز؛ فضایی برای یادگیری مهندسی، تجربه علمی، کار گروهی و همکاری بین‌رشته‌ای.</p></div></div></div></section>
+<section class="section compact-section" id="faculty"><div class="container"><div class="faculty-panel reveal"><div class="university-mark"><img src="assets/university-tabriz.svg" alt="نشان دانشگاه تبریز" loading="lazy"></div><div class="faculty-copy"><span class="section-kicker">OUR FACULTY</span><h2>دانشکده فنی و مهندسی میانه</h2><p>دانشکده فنی و مهندسی میانه، بخشی از دانشگاه تبریز، بستری برای آموزش مهندسی و پرورش نگاه مسئله‌محور دانشجویان است. انجمن‌های علمی در کنار آموزش دانشگاهی، فرصت یادگیری عملی، کار گروهی، تبادل تجربه و شکل‌گیری ایده‌های مشترک میان مهندسی کامپیوتر، مکانیک و صنایع را فراهم می‌کنند.</p></div></div></div></section>
   </main>
 
   <footer class="footer">
